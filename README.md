@@ -8,6 +8,15 @@ VelichanのAI動画制作ノート。企画、参照素材、絵コンテ、映�
 
 ## 作品
 
+### [CEL TALK / 一枚の絵が、話しだす](projects/cel-talk-animation/README.md)
+
+動画生成AIを使わず、人物画・口・目を合成した28秒の試作。3段階の口から母音を手掛かりにした6種類の口へ、まばたきと首の動きも改良しました。中崎工房さんの元投稿への引用と、発音時刻推定の限界も記録しています。
+
+- [制作工程](projects/cel-talk-animation/workflow.md)
+- [改善点と残る限界](projects/cel-talk-animation/lessons.md)
+- [検証結果・公開記録](projects/cel-talk-animation/evidence.md)
+- [完成動画付きの引用投稿](https://x.com/VelichanApp/status/2128528340613054635)
+
 ### [TABLE FOR ONE / 一人分](projects/table-for-one/README.md)
 
 3分のAI心理ホラー。扉の寸法や浮く包丁の修正、ストーリーボード参照の検証、静止画と音で作った最後の6秒などをまとめました。
