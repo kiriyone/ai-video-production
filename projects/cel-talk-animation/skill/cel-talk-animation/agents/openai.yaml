@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cel Talk｜一枚絵の口パク動画"
+  short_description: "人物画と音声から、口・まばたき・字幕を重ねたセル式アニメ動画を制作"
+  default_prompt: "$cel-talk-animation を使って、人物画と日本語の台本からセル式の口パク動画を作ってください。"

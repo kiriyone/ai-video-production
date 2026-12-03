@@ -1,0 +1,20 @@
+{
+  "date_chicago": "2026-12-03",
+  "python": "3.12.14",
+  "pillow": "13.0.0",
+  "numpy": "2.3.5",
+  "platform": "Windows",
+  "font": "Yu Gothic Bold (system font, not bundled)",
+  "api_calls_for_replay": 0,
+  "run_from_unrelated_working_directory": true,
+  "full_video_decode_errors": 0,
+  "matches_original_v2_sha256": [
+    "prototype.mp4",
+    "preview.jpg",
+    "validation.json",
+    "visemes.json"
+  ],
+  "mp4_sha256": "ed744806d25824c65161f036f9a5621f14959c6df78646d7fc7a6bc431632b4f",
+  "duration_seconds": 28.48,
+  "note": "Byte equality was verified on the same local software and font environment; not guaranteed across environments."
+}

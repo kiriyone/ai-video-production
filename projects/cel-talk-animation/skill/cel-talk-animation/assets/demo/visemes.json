@@ -1,0 +1,986 @@
+[
+  {
+    "start": 0.14,
+    "end": 0.18,
+    "state": 5,
+    "reading": "ど"
+  },
+  {
+    "start": 0.18,
+    "end": 0.26,
+    "state": 3,
+    "reading": "う"
+  },
+  {
+    "start": 0.26,
+    "end": 0.4,
+    "state": 5,
+    "reading": "も"
+  },
+  {
+    "start": 1.3,
+    "end": 1.3900000000000001,
+    "state": 3,
+    "reading": "う"
+  },
+  {
+    "start": 1.3900000000000001,
+    "end": 1.48,
+    "state": 5,
+    "reading": "ご"
+  },
+  {
+    "start": 1.48,
+    "end": 1.58,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 1.6,
+    "end": 1.66,
+    "state": 4,
+    "reading": "て"
+  },
+  {
+    "start": 1.66,
+    "end": 1.74,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 1.74,
+    "end": 1.86,
+    "state": 3,
+    "reading": "る"
+  },
+  {
+    "start": 1.86,
+    "end": 1.9,
+    "state": 5,
+    "reading": "よ"
+  },
+  {
+    "start": 1.9,
+    "end": 2.0,
+    "state": 3,
+    "reading": "う"
+  },
+  {
+    "start": 2.0,
+    "end": 2.14,
+    "state": 2,
+    "reading": "に"
+  },
+  {
+    "start": 2.14,
+    "end": 2.24,
+    "state": 2,
+    "reading": "み"
+  },
+  {
+    "start": 2.24,
+    "end": 2.34,
+    "state": 4,
+    "reading": "え"
+  },
+  {
+    "start": 2.34,
+    "end": 2.48,
+    "state": 1,
+    "reading": "ま"
+  },
+  {
+    "start": 2.48,
+    "end": 2.6,
+    "state": 3,
+    "reading": "す"
+  },
+  {
+    "start": 2.68,
+    "end": 2.76,
+    "state": 1,
+    "reading": "が"
+  },
+  {
+    "start": 3.52,
+    "end": 3.566666666666667,
+    "state": 1,
+    "reading": "わ"
+  },
+  {
+    "start": 3.566666666666667,
+    "end": 3.6133333333333333,
+    "state": 1,
+    "reading": "た"
+  },
+  {
+    "start": 3.6133333333333333,
+    "end": 3.66,
+    "state": 2,
+    "reading": "し"
+  },
+  {
+    "start": 3.66,
+    "end": 3.94,
+    "state": 1,
+    "reading": "わ"
+  },
+  {
+    "start": 3.94,
+    "end": 4.07,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 4.07,
+    "end": 4.2,
+    "state": 2,
+    "reading": "ち"
+  },
+  {
+    "start": 4.2,
+    "end": 4.300000000000001,
+    "state": 1,
+    "reading": "ま"
+  },
+  {
+    "start": 4.300000000000001,
+    "end": 4.4,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 4.5,
+    "end": 4.56,
+    "state": 5,
+    "reading": "の"
+  },
+  {
+    "start": 4.58,
+    "end": 4.7,
+    "state": 4,
+    "reading": "え"
+  },
+  {
+    "start": 4.7,
+    "end": 4.8,
+    "state": 1,
+    "reading": "か"
+  },
+  {
+    "start": 4.8,
+    "end": 4.94,
+    "state": 1,
+    "reading": "ら"
+  },
+  {
+    "start": 4.94,
+    "end": 5.04,
+    "state": 4,
+    "reading": "で"
+  },
+  {
+    "start": 5.06,
+    "end": 5.14,
+    "state": 2,
+    "reading": "き"
+  },
+  {
+    "start": 5.14,
+    "end": 5.22,
+    "state": 4,
+    "reading": "て"
+  },
+  {
+    "start": 5.22,
+    "end": 5.32,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 5.34,
+    "end": 5.5,
+    "state": 1,
+    "reading": "ま"
+  },
+  {
+    "start": 5.5,
+    "end": 5.56,
+    "state": 3,
+    "reading": "す"
+  },
+  {
+    "start": 6.66,
+    "end": 6.74,
+    "state": 5,
+    "reading": "こ"
+  },
+  {
+    "start": 6.74,
+    "end": 6.82,
+    "state": 4,
+    "reading": "え"
+  },
+  {
+    "start": 6.9,
+    "end": 6.98,
+    "state": 1,
+    "reading": "が"
+  },
+  {
+    "start": 7.0,
+    "end": 7.140000000000001,
+    "state": 2,
+    "reading": "ち"
+  },
+  {
+    "start": 7.140000000000001,
+    "end": 7.28,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 7.28,
+    "end": 7.36,
+    "state": 1,
+    "reading": "さ"
+  },
+  {
+    "start": 7.36,
+    "end": 7.48,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 7.48,
+    "end": 7.9,
+    "state": 5,
+    "reading": "と"
+  },
+  {
+    "start": 8.039,
+    "end": 8.1295,
+    "state": 3,
+    "reading": "く"
+  },
+  {
+    "start": 8.1295,
+    "end": 8.22,
+    "state": 2,
+    "reading": "ち"
+  },
+  {
+    "start": 8.22,
+    "end": 8.4,
+    "state": 5,
+    "reading": "も"
+  },
+  {
+    "start": 8.4,
+    "end": 8.52,
+    "state": 2,
+    "reading": "ち"
+  },
+  {
+    "start": 8.52,
+    "end": 8.64,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 8.66,
+    "end": 8.82,
+    "state": 1,
+    "reading": "さ"
+  },
+  {
+    "start": 8.82,
+    "end": 8.96,
+    "state": 3,
+    "reading": "く"
+  },
+  {
+    "start": 9.82,
+    "end": 9.879999999999999,
+    "state": 5,
+    "reading": "お"
+  },
+  {
+    "start": 9.879999999999999,
+    "end": 9.94,
+    "state": 5,
+    "reading": "お"
+  },
+  {
+    "start": 9.94,
+    "end": 10.08,
+    "state": 2,
+    "reading": "き"
+  },
+  {
+    "start": 10.1,
+    "end": 10.18,
+    "state": 1,
+    "reading": "な"
+  },
+  {
+    "start": 10.26,
+    "end": 10.32,
+    "state": 5,
+    "reading": "こ"
+  },
+  {
+    "start": 10.32,
+    "end": 10.38,
+    "state": 4,
+    "reading": "え"
+  },
+  {
+    "start": 10.38,
+    "end": 10.58,
+    "state": 1,
+    "reading": "な"
+  },
+  {
+    "start": 10.58,
+    "end": 10.9,
+    "state": 1,
+    "reading": "ら"
+  },
+  {
+    "start": 11.02,
+    "end": 11.11,
+    "state": 3,
+    "reading": "く"
+  },
+  {
+    "start": 11.11,
+    "end": 11.2,
+    "state": 2,
+    "reading": "ち"
+  },
+  {
+    "start": 11.38,
+    "end": 11.42,
+    "state": 5,
+    "reading": "を"
+  },
+  {
+    "start": 11.48,
+    "end": 11.56,
+    "state": 5,
+    "reading": "お"
+  },
+  {
+    "start": 11.56,
+    "end": 11.64,
+    "state": 5,
+    "reading": "お"
+  },
+  {
+    "start": 11.64,
+    "end": 11.76,
+    "state": 2,
+    "reading": "き"
+  },
+  {
+    "start": 11.84,
+    "end": 11.88,
+    "state": 3,
+    "reading": "く"
+  },
+  {
+    "start": 11.98,
+    "end": 12.05,
+    "state": 2,
+    "reading": "ひ"
+  },
+  {
+    "start": 12.05,
+    "end": 12.12,
+    "state": 1,
+    "reading": "ら"
+  },
+  {
+    "start": 12.12,
+    "end": 12.24,
+    "state": 2,
+    "reading": "き"
+  },
+  {
+    "start": 12.24,
+    "end": 12.4,
+    "state": 1,
+    "reading": "ま"
+  },
+  {
+    "start": 12.4,
+    "end": 12.46,
+    "state": 3,
+    "reading": "す"
+  },
+  {
+    "start": 13.34,
+    "end": 13.45,
+    "state": 5,
+    "reading": "と"
+  },
+  {
+    "start": 13.45,
+    "end": 13.56,
+    "state": 2,
+    "reading": "き"
+  },
+  {
+    "start": 13.56,
+    "end": 13.870000000000001,
+    "state": 5,
+    "reading": "ど"
+  },
+  {
+    "start": 13.870000000000001,
+    "end": 14.18,
+    "state": 2,
+    "reading": "き"
+  },
+  {
+    "start": 14.2,
+    "end": 14.32,
+    "state": 1,
+    "reading": "ま"
+  },
+  {
+    "start": 14.32,
+    "end": 14.46,
+    "state": 1,
+    "reading": "ば"
+  },
+  {
+    "start": 14.46,
+    "end": 14.62,
+    "state": 1,
+    "reading": "た"
+  },
+  {
+    "start": 14.62,
+    "end": 14.78,
+    "state": 2,
+    "reading": "き"
+  },
+  {
+    "start": 15.72,
+    "end": 15.82,
+    "state": 3,
+    "reading": "す"
+  },
+  {
+    "start": 15.82,
+    "end": 15.92,
+    "state": 5,
+    "reading": "こ"
+  },
+  {
+    "start": 15.92,
+    "end": 16.079,
+    "state": 2,
+    "reading": "し"
+  },
+  {
+    "start": 16.079,
+    "end": 16.189500000000002,
+    "state": 3,
+    "reading": "く"
+  },
+  {
+    "start": 16.189500000000002,
+    "end": 16.3,
+    "state": 2,
+    "reading": "び"
+  },
+  {
+    "start": 16.3,
+    "end": 16.42,
+    "state": 5,
+    "reading": "を"
+  },
+  {
+    "start": 16.42,
+    "end": 16.52,
+    "state": 3,
+    "reading": "ふ"
+  },
+  {
+    "start": 16.52,
+    "end": 16.62,
+    "state": 3,
+    "reading": "る"
+  },
+  {
+    "start": 16.62,
+    "end": 16.72,
+    "state": 1,
+    "reading": "だ"
+  },
+  {
+    "start": 16.74,
+    "end": 16.82,
+    "state": 4,
+    "reading": "け"
+  },
+  {
+    "start": 16.82,
+    "end": 17.34,
+    "state": 4,
+    "reading": "で"
+  },
+  {
+    "start": 17.36,
+    "end": 17.42,
+    "state": 2,
+    "reading": "ち"
+  },
+  {
+    "start": 17.42,
+    "end": 17.46,
+    "state": 1,
+    "reading": "ゃ"
+  },
+  {
+    "start": 17.48,
+    "end": 17.58,
+    "state": 0,
+    "reading": "ん"
+  },
+  {
+    "start": 17.64,
+    "end": 17.72,
+    "state": 5,
+    "reading": "と"
+  },
+  {
+    "start": 17.72,
+    "end": 17.799999999999997,
+    "state": 1,
+    "reading": "は"
+  },
+  {
+    "start": 17.799999999999997,
+    "end": 17.88,
+    "state": 1,
+    "reading": "な"
+  },
+  {
+    "start": 17.88,
+    "end": 17.96,
+    "state": 2,
+    "reading": "し"
+  },
+  {
+    "start": 17.98,
+    "end": 18.04,
+    "state": 4,
+    "reading": "て"
+  },
+  {
+    "start": 18.04,
+    "end": 18.1,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 18.1,
+    "end": 18.22,
+    "state": 3,
+    "reading": "る"
+  },
+  {
+    "start": 18.3,
+    "end": 18.35,
+    "state": 1,
+    "reading": "か"
+  },
+  {
+    "start": 18.35,
+    "end": 18.4,
+    "state": 0,
+    "reading": "ん"
+  },
+  {
+    "start": 18.42,
+    "end": 18.52,
+    "state": 2,
+    "reading": "じ"
+  },
+  {
+    "start": 18.52,
+    "end": 18.64,
+    "state": 2,
+    "reading": "に"
+  },
+  {
+    "start": 18.64,
+    "end": 18.72,
+    "state": 1,
+    "reading": "な"
+  },
+  {
+    "start": 18.72,
+    "end": 18.8,
+    "state": 3,
+    "reading": "る"
+  },
+  {
+    "start": 18.8,
+    "end": 18.92,
+    "state": 4,
+    "reading": "で"
+  },
+  {
+    "start": 18.92,
+    "end": 19.0,
+    "state": 2,
+    "reading": "し"
+  },
+  {
+    "start": 19.0,
+    "end": 19.04,
+    "state": 5,
+    "reading": "ょ"
+  },
+  {
+    "start": 19.04,
+    "end": 19.12,
+    "state": 3,
+    "reading": "う"
+  },
+  {
+    "start": 20.1,
+    "end": 20.22,
+    "state": 1,
+    "reading": "は"
+  },
+  {
+    "start": 20.22,
+    "end": 20.34,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 20.34,
+    "end": 20.439999999999998,
+    "state": 4,
+    "reading": "け"
+  },
+  {
+    "start": 20.439999999999998,
+    "end": 20.54,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 20.54,
+    "end": 20.7,
+    "state": 5,
+    "reading": "と"
+  },
+  {
+    "start": 20.78,
+    "end": 20.82,
+    "state": 2,
+    "reading": "じ"
+  },
+  {
+    "start": 20.94,
+    "end": 21.0,
+    "state": 1,
+    "reading": "ま"
+  },
+  {
+    "start": 21.0,
+    "end": 21.06,
+    "state": 3,
+    "reading": "く"
+  },
+  {
+    "start": 21.06,
+    "end": 21.44,
+    "state": 5,
+    "reading": "も"
+  },
+  {
+    "start": 21.44,
+    "end": 21.57,
+    "state": 4,
+    "reading": "べ"
+  },
+  {
+    "start": 21.57,
+    "end": 21.7,
+    "state": 3,
+    "reading": "つ"
+  },
+  {
+    "start": 21.7,
+    "end": 21.810000000000002,
+    "state": 4,
+    "reading": "べ"
+  },
+  {
+    "start": 21.810000000000002,
+    "end": 21.92,
+    "state": 3,
+    "reading": "つ"
+  },
+  {
+    "start": 21.92,
+    "end": 22.06,
+    "state": 5,
+    "reading": "の"
+  },
+  {
+    "start": 22.1,
+    "end": 22.16,
+    "state": 4,
+    "reading": "れ"
+  },
+  {
+    "start": 22.16,
+    "end": 22.26,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 22.26,
+    "end": 22.3,
+    "state": 1,
+    "reading": "や"
+  },
+  {
+    "start": 22.3,
+    "end": 22.4,
+    "state": 1,
+    "reading": "ー"
+  },
+  {
+    "start": 22.4,
+    "end": 22.54,
+    "state": 4,
+    "reading": "で"
+  },
+  {
+    "start": 22.58,
+    "end": 22.64,
+    "state": 3,
+    "reading": "す"
+  },
+  {
+    "start": 23.54,
+    "end": 23.63,
+    "state": 5,
+    "reading": "ど"
+  },
+  {
+    "start": 23.63,
+    "end": 23.72,
+    "state": 3,
+    "reading": "う"
+  },
+  {
+    "start": 23.72,
+    "end": 23.88,
+    "state": 1,
+    "reading": "が"
+  },
+  {
+    "start": 23.88,
+    "end": 23.979999999999997,
+    "state": 4,
+    "reading": "せ"
+  },
+  {
+    "start": 23.979999999999997,
+    "end": 24.08,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 24.08,
+    "end": 24.2,
+    "state": 4,
+    "reading": "せ"
+  },
+  {
+    "start": 24.2,
+    "end": 24.32,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 24.32,
+    "end": 24.415,
+    "state": 4,
+    "reading": "え"
+  },
+  {
+    "start": 24.415,
+    "end": 24.509999999999998,
+    "state": 4,
+    "reading": "ー"
+  },
+  {
+    "start": 24.509999999999998,
+    "end": 24.605,
+    "state": 1,
+    "reading": "あ"
+  },
+  {
+    "start": 24.605,
+    "end": 24.7,
+    "state": 2,
+    "reading": "い"
+  },
+  {
+    "start": 24.7,
+    "end": 24.92,
+    "state": 5,
+    "reading": "を"
+  },
+  {
+    "start": 24.92,
+    "end": 24.98,
+    "state": 3,
+    "reading": "つ"
+  },
+  {
+    "start": 24.98,
+    "end": 25.04,
+    "state": 1,
+    "reading": "か"
+  },
+  {
+    "start": 25.04,
+    "end": 25.18,
+    "state": 1,
+    "reading": "わ"
+  },
+  {
+    "start": 25.18,
+    "end": 25.3,
+    "state": 3,
+    "reading": "ず"
+  },
+  {
+    "start": 25.3,
+    "end": 25.88,
+    "state": 2,
+    "reading": "に"
+  },
+  {
+    "start": 25.88,
+    "end": 26.04,
+    "state": 4,
+    "reading": "え"
+  },
+  {
+    "start": 26.1,
+    "end": 26.24,
+    "state": 5,
+    "reading": "と"
+  },
+  {
+    "start": 26.24,
+    "end": 26.36,
+    "state": 5,
+    "reading": "こ"
+  },
+  {
+    "start": 26.36,
+    "end": 26.48,
+    "state": 4,
+    "reading": "え"
+  },
+  {
+    "start": 26.48,
+    "end": 26.64,
+    "state": 5,
+    "reading": "を"
+  },
+  {
+    "start": 26.64,
+    "end": 26.78,
+    "state": 3,
+    "reading": "く"
+  },
+  {
+    "start": 26.78,
+    "end": 26.88,
+    "state": 2,
+    "reading": "み"
+  },
+  {
+    "start": 26.9,
+    "end": 26.96,
+    "state": 1,
+    "reading": "あ"
+  },
+  {
+    "start": 26.96,
+    "end": 27.08,
+    "state": 1,
+    "reading": "わ"
+  },
+  {
+    "start": 27.1,
+    "end": 27.24,
+    "state": 4,
+    "reading": "せ"
+  },
+  {
+    "start": 27.24,
+    "end": 27.5,
+    "state": 1,
+    "reading": "た"
+  },
+  {
+    "start": 27.5,
+    "end": 27.54,
+    "state": 2,
+    "reading": "し"
+  },
+  {
+    "start": 27.74,
+    "end": 27.75,
+    "state": 1,
+    "reading": "さ"
+  },
+  {
+    "start": 27.75,
+    "end": 27.76,
+    "state": 3,
+    "reading": "く"
+  },
+  {
+    "start": 27.76,
+    "end": 27.85,
+    "state": 2,
+    "reading": "ひ"
+  },
+  {
+    "start": 27.85,
+    "end": 27.94,
+    "state": 0,
+    "reading": "ん"
+  },
+  {
+    "start": 27.94,
+    "end": 28.08,
+    "state": 4,
+    "reading": "で"
+  },
+  {
+    "start": 28.12,
+    "end": 28.2,
+    "state": 3,
+    "reading": "す"
+  }
+]

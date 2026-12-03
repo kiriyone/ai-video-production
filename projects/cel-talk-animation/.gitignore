@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+cel-talk-output/
+output/
+.env
+.env.*
