@@ -1,70 +1,70 @@
-# Blender + AI Hybrid Workflows for Short-Form Video (2026-12)
+# Blender + AI ハイブリッドワークフロー（ショート動画向け・2026-12）
 
-Research compiled for Velichan / @VelichanApp — hybrid approaches for high-quality Instagram Reels, TikTok, and YouTube Shorts episodes.
+Velichan / @VelichanApp 向けにまとめた調査ノート。Instagram Reels、TikTok、YouTube Shortsなどのショートエピソード向けに、ハイブリッド手法を整理。
 
-## Core Idea
-Pure AI video generation has cost-effectiveness limits when chasing consistency and quality. Hybrid (AI for speed/prep + Blender for control) is currently the strongest practical path for series-style short episodes.
+## 基本的な考え方
+純粋な動画生成AIは、一貫性やクオリティを追い求めると費用対効果の限界が出やすい。現時点では、**AIでスピードと下準備を担い、Blenderでコントロールを握る**ハイブリッドが、シリーズものショート動画にいちばん実用的と考えられている。
 
-## Main Hybrid Types (as of late 2026)
+## 主なハイブリッド手法（2026年後半時点）
 
-### 1. AI Agents Controlling Blender (MCP)
-- Official Blender Lab MCP server + Claude (Desktop or Code)
-- Natural language → scene building, lighting, simple animation, scripts
-- Example: Claude blocks a scene in grey boxes, then used as motion reference for Seedance / other video models
-- Key resources:
-  - Artlist tutorial: "How to Control AI Video Camera Moves with Claude + Blender (Seedance 2.5)" — very clear blocking workflow
-  - Komputer Mechanic: Claude + Blender + Higgsfield full workflow
+### 1. AIエージェントでBlenderを操作（MCP連携）
+- 公式のBlender Lab MCPサーバー + Claude（Desktop / Code）
+- 自然言語でシーン構築・ライティング・簡単なアニメーション・スクリプト作成を指示できる
+- 代表例：Claudeでグレーボックスのシーンをブロック → それをモーションリファレンスとしてSeedanceなどの動画AIに渡す
+- 参考資料：
+  - Artlist：「How to Control AI Video Camera Moves with Claude + Blender (Seedance 2.5)」（ブロッキングの流れがわかりやすい）
+  - Komputer Mechanic：Claude + Blender + Higgsfieldの完全ワークフロー
 
-### 2. Text/Image → 3D → Blender Finish
-- Tools: Meshy, Tripo, Rodin (Hyper3D), Hunyuan3D
-- Plugins/bridges drop generated models directly into Blender
-- Use for characters, props, environments; clean topology and materials in Blender
+### 2. テキスト/画像 → 3D生成 → Blenderで仕上げ
+- 主なツール：Meshy、Tripo、Rodin（Hyper3D）、Hunyuan3D
+- プラグインやブリッジで生成したモデルをそのままBlenderに取り込める
+- キャラ・小道具・背景の素材として使い、Blenderでトポロジーやマテリアルを整える
 
-### 3. AI Motion → Blender Adjustment
-- Text-to-motion or video mocap (Uthana, DeepMotion, Move AI, Kimodo, etc.)
-- Retarget onto Blender rigs, then refine acting/timing
+### 3. AIモーション生成 → Blenderで調整
+- テキストからのモーション生成や、動画からのモーションキャプチャ（Uthana、DeepMotion、Move AI、Kimodoなど）
+- Blenderのリグにリターゲットしてから、演技やタイミングを細かく調整
 
-### 4. Blender Blockout / Camera Control → AI Video Finish
-- Strongest practical pattern for shorts right now
-- Block camera paths, timing, and layout in Blender (often with Claude)
-- Export playblast / grey-box as motion reference for Seedance 2.5, Higgsfield, etc.
-- Saves credits because generations match intended framing
-- Higgsfield Blender Plugin is especially convenient for this
+### 4. Blenderでブロックアウト／カメラ制御 → AI動画で仕上げ
+- 現時点でショート動画にいちばん実用的なパターン
+- Blender（多くはClaude併用）でカメラパス・タイミング・レイアウトを先に固める
+- プレイブラストやグレーボックスをモーションリファレンスとしてSeedance 2.5やHiggsfieldなどに渡す
+- 生成結果が意図したフレーミングに近くなるため、クレジットの無駄が減る
+- HiggsfieldのBlenderプラグインが特に便利
 
-### 5. Rendering Optimization
-- Built-in OpenImageDenoise: low sample counts look close to high-sample renders
-- Hybrid: low-quality Blender render + AI upscale / restyle
+### 5. レンダリングの最適化
+- 標準搭載のOpenImageDenoise：少ないサンプル数でも高サンプルに近い品質になる
+- 低品質なBlenderレンダー + AIアップスケール／リスタイルの組み合わせも有効
 
-## Reference Videos & Workflows
-- Artlist: Claude + Blender blocking → Seedance (high view count, clear demo)
-- The SI Filmmaking Advantage: multiple shorts (horror, etc.) using Claude Opus + Blender blocking + Seedance. Explicit cost notes (~$90 for one short after many tries)
-- pinkpocketTV: "How I Made a Cinematic Short Film with Blender and AI" (Blender + Claude + fal.ai)
-- Higgsfield Blender Plugin demos (multiple YouTubers): camera control without wasting credits
-- Japanese tutorial exists: Higgsfield Blender Plugin workflow explanation
+## 参考になる動画・ワークフロー
+- Artlist：Claude + Blenderブロッキング → Seedance（視聴回数が多く、流れがわかりやすい）
+- The SI Filmmaking Advantage：Claude Opus + Blenderブロッキング + Seedanceでホラーショートなどを複数制作。コスト感の記述あり（一本で約$90、12回試行など）
+- pinkpocketTV：「How I Made a Cinematic Short Film with Blender and AI」（Blender + Claude + fal.ai）
+- Higgsfield Blender Pluginのデモ（複数のYouTuber）：クレジットを無駄にせずカメラをコントロールする例
+- 日本語の解説動画も存在：Higgsfield Blender Pluginワークフロー
 
-## Instagram / Social Accounts Worth Watching or Aiming Toward
-- **@pinkpockettv** — Blender / UE5 + AI hybrid experiments, cinematic shorts. Good hybrid energy.
-- **@therealblenderender** — Blender-focused, memes + tutorials, growing 3D+AI angle. Accessible style.
-- Official **@blender.official** — for pure Blender inspiration and community.
-- Search hashtags: #blender3d #blendercommunity on Reels for high-engagement pure Blender work (car edits, environments, product).
-- Aiming direction for Velichan: Japanese-language making-of + original short episodes that show both AI speed and Blender control (consistent characters, precise camera, series continuity). Differentiator = process transparency + hybrid quality.
+## 参考になるInstagram／SNSアカウント
+- **@pinkpockettv** — Blender / UE5 + AIのハイブリッド実験をしている。シネマティック寄り。
+- **@therealblenderender** — Blender中心で、ミーム＋チュートリアル。最近3D+AIも触りつつある。親しみやすいスタイル。
+- 公式 **@blender.official** — 純粋Blenderのインスピレーションやコミュニティ向け。
+- ハッシュタグ：`#blender3d` `#blendercommunity` でReelsを検索すると、車編集や環境・プロダクトなど高エンゲージメントの純粋Blender作品が多い。
+- Velichan向けの方向性：日本語のmaking-of + オリジナルショートエピソードで、「AIのスピードとBlenderのコントロール（キャラ一貫性・精密なカメラ・シリーズの継続性）」を両方見せるスタイル。差別化は「過程の透明性 + ハイブリッドの品質」。
 
-## Practical Starting Path for Short Episodes
-1. Install Blender 5.1+ and official MCP add-on.
-2. Connect Claude Desktop / Code.
-3. Practice grey-box blocking of one 15–30s vertical scene.
-4. Export as motion reference into preferred AI video tool.
-5. Optionally generate assets with Meshy/Tripo and import for higher fidelity.
-6. Iterate on acting/timing in Blender where AI is weak.
+## ショートエピソード向けの始めやすいステップ
+1. Blender 5.1以降と公式MCPアドオンをインストール。
+2. Claude Desktop / Codeと接続。
+3. 15〜30秒の縦型シーンをグレーボックスでブロッキングする練習。
+4. モーションリファレンスとして好きなAI動画ツールに渡す。
+5. 必要に応じてMeshy/Tripoなどで素材生成し、Blenderにインポートして精度を上げる。
+6. AIが弱い部分（演技のニュアンスやタイミング）はBlenderで追加調整。
 
-## Cost-Effectiveness Note
-Hybrid reduces wasted AI video generations. Blender (free) provides the controllable foundation; AI credits are spent more efficiently on final look rather than repeated camera guesses.
+## 費用対効果について
+ハイブリッドにすることで、AI動画生成の無駄な再生成が減る。Blender（無料）がコントロール可能な土台を提供し、AIクレジットは「最終的な見た目」に集中して使えるようになる。
 
-## Next Research / Experiments
-- Test official Blender MCP + Claude on a simple Mochi/Goma-style vertical loop.
-- Compare Higgsfield plugin vs pure MCP blocking.
-- Document one full short episode pipeline with actual credit/time numbers.
+## 今後の調査・実験メモ
+- 公式Blender MCP + Claudeで、簡単なMochi/Goma風の縦型ループを試す。
+- Higgsfieldプラグインと純粋MCPブロッキングを比較。
+- 実際のクレジット数・作業時間を記録しながら、一本のショートエピソードパイプラインを文書化。
 
 ---
-Last updated: 2026-12-03
-Sources: Web search of recent tutorials, X posts, Instagram accounts, and tool docs (Blender MCP, Higgsfield plugin, Seedance workflows, etc.).
+最終更新：2026-12-03
+情報源：最近のチュートリアル、X投稿、Instagramアカウント、ツール公式ドキュメント（Blender MCP、Higgsfieldプラグイン、Seedanceワークフローなど）を調査。
